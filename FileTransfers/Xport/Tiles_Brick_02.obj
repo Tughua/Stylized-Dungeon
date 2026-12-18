@@ -1,6 +1,6 @@
 # Blender 5.2.0 LTS
 # www.blender.org
-mtllib Tiles_Wall_01.mtl
+mtllib Tiles_Brick_02.mtl
 o Tile_Brick_01
 v 0.738084 -0.005142 -0.084554
 v 0.738084 0.217080 -0.084554
